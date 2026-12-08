@@ -1,0 +1,10 @@
+[project]
+name = "gsuid-plugin-xiaoan-billing"
+version = "1.0.0"
+description = "小岸付费管理：QQ 群领养授权、续费、QQBot 群映射、自动清理、临期提醒与 AI 工具"
+requires-python = ">=3.11,<4.0"
+dependencies = ["playwright>=1.49.0"]
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"

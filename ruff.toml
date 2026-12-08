@@ -1,0 +1,37 @@
+line-length = 120
+target-version = "py311"
+exclude = [
+    ".git",
+    ".venv",
+    "__pycache__",
+    "build",
+    "dist",
+    "XiaoAnBilling/resources",
+]
+
+[lint]
+select = ["E", "F", "I", "W", "ASYNC"]
+ignore = ["ASYNC109"]
+
+[lint.per-file-ignores]
+"XiaoAnBilling/xiaoan_render/css.py" = ["E501"]
+"XiaoAnBilling/xiaoan_render/cards.py" = ["E501"]
+"XiaoAnBilling/xiaoan_ai/knowledge.py" = ["E501"]
+
+[lint.isort]
+combine-as-imports = true
+length-sort = true
+known-first-party = ["gsuid_core", "XiaoAnBilling"]
+section-order = [
+    "future",
+    "standard-library",
+    "third-party",
+    "first-party",
+    "local-folder",
+]
+
+[format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"

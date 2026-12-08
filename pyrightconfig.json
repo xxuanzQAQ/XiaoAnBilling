@@ -1,0 +1,5 @@
+{
+  "include": ["XiaoAnBilling"],
+  "extraPaths": ["../../..", "../../../gsuid_core"],
+  "typeCheckingMode": "basic"
+}
